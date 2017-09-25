@@ -1,0 +1,3 @@
+Welcome to the PicPlay wiki!
+
+Tap and hold menu buttons Rotate, grayscale to get the effect. Multitouch on image and perform scale,translate and rotation.
